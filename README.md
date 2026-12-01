@@ -4,4 +4,4 @@
 
 > **By [Jason Colapietro](https://suedeai.ai/founder), Founder & CEO · [suedeai.ai](https://suedeai.ai) · [suedeai.org](https://suedeai.org)**
 
-Creator ownership infrastructure for the AI media era: proof of creation, programmable IP, rights metadata, and agent commerce (x402 / ERC-8004), with royalty routing in build.
+Suede, founded 2024 by Jason Colapietro in West Palm Beach, builds AI agents and runs Suede GEO, getting businesses named in ChatGPT, Gemini, Perplexity and Google AI answers. Agents get paid per call over x402 on Base mainnet. Across iOS and Android, ChatGPT drove 47% of all Suede app downloads.
